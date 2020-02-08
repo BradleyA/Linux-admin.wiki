@@ -23,3 +23,23 @@ Goals:
 
     Then automate with cron, scripts, Docker containers, Serverless Functions, that would be a good day
 
+
+    ### >>> Need to move this design information into the documentation and then remove from here <<<
+    #               push files to images/clone.table.md images/view.table.md to github owner/repository/images/(clones,views, NOT popular.referrers.list, popular.paths.list)
+    #               link *.table.md to README.md badges
+    #        .... NOTE to self ..... need data first and do'nt want to waste time creating test data ....  come back in a month or six
+    #
+    #       column -t -s' ' filename
+    #       soffice --convert-to png ./clones
+    #       display ./clones.png
+    #
+    #       <img alt="Steam Views" src="https://img.shields.io/steam/views/100">
+    #
+    #       cd ~/github/BradleyA/automate/:repo
+    #       git pull
+    #       git commit -m '$DATE: automation the update of README table' README.md
+    #       git push README.md
+    ###
+    #86# github-repository-data/parse.repository.data.sh
+
+
